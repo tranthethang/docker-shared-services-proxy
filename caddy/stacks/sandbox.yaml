@@ -8,6 +8,9 @@ services:
           - s3.minio.sandbox.localhost
           # The IdP container fetches its own JWKS over HTTPS (id_token_hint at /oauth2/end-session).
           - idp.sandbox.localhost
+          # ZITADEL OIDC discovery/JWKS and Garage S3 accessed from CMS dev containers.
+          - zitadel.sandbox.localhost
+          - s3.garage.sandbox.localhost
 
 networks:
   traefik_proxy:
